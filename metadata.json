@@ -1,0 +1,7 @@
+{
+  "name": "找阵地优化-AI调解员",
+  "description": "A government service station finder application featuring a grid navigation home page and a map-based detail exploration page with filtering and distance calculation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
